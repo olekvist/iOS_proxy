@@ -81,6 +81,10 @@
     {
       "name": "speedtest",
       "url": "https://raw.githubusercontent.com/olekvist/iOS_proxy/main/icons/speedtest.png"
+    },
+    {
+      "name": "NodeSeek",
+      "url": "https://raw.githubusercontent.com/olekvist/iOS_proxy/main/icons/NodeSeek.png"
     }
   ]
 }
